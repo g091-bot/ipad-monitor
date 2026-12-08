@@ -1,4 +1,3 @@
-
 {
   "_說明": "過埤國小 iPad 電量監控設定",
   "school": {
@@ -18,17 +17,64 @@
   },
   "utcOffsetHours": 8,
   "historyDays": 14,
-  "_carts說明": "依 Jamf 使用者名稱或裝置名稱分組；A01 等無分隔符格式需搭配修改 classify 函式。",
+  "_carts說明": "僅發布明確符合編號與格號範圍的本校設備；特教編號尚待確認。",
   "carts": [
-    { "prefix": "A", "label": "A車", "kind": "student" },
-    { "prefix": "B", "label": "B車", "kind": "student" },
-    { "prefix": "C", "label": "C車", "kind": "student" },
-    { "prefix": "D", "label": "D車", "kind": "student" },
-    { "prefix": "E", "label": "E車", "kind": "student" },
-    { "prefix": "F", "label": "F車", "kind": "student" },
-    { "prefix": "QEC-A", "label": "QEC-A", "kind": "student" },
-    { "prefix": "QEC-B", "label": "QEC-B", "kind": "student" },
-    { "prefix": "特", "label": "特教專用", "kind": "student" }
+    {
+      "prefix": "A",
+      "label": "A車",
+      "kind": "student",
+      "capacity": 31
+    },
+    {
+      "prefix": "B",
+      "label": "B車",
+      "kind": "student",
+      "capacity": 31
+    },
+    {
+      "prefix": "C",
+      "label": "C車",
+      "kind": "student",
+      "capacity": 31
+    },
+    {
+      "prefix": "D",
+      "label": "D車",
+      "kind": "student",
+      "capacity": 31
+    },
+    {
+      "prefix": "E",
+      "label": "E車",
+      "kind": "student",
+      "capacity": 31
+    },
+    {
+      "prefix": "F",
+      "label": "F車",
+      "kind": "student",
+      "capacity": 31
+    },
+    {
+      "prefix": "QEC-A",
+      "label": "QEC-A",
+      "kind": "student",
+      "capacity": 30
+    },
+    {
+      "prefix": "QEC-B",
+      "label": "QEC-B",
+      "kind": "student",
+      "capacity": 30
+    },
+    {
+      "prefix": "特",
+      "label": "特教專用",
+      "kind": "student",
+      "capacity": 5,
+      "publicPrefix": "SPECIAL"
+    }
   ],
-  "otherLabel": "其他"
+  "otherLabel": "其他",
+  "expectedTotal": 251
 }
